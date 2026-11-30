@@ -5,26 +5,12 @@
 /* Scale the desktop composition as a whole, preserving its typography ratios. */
 @media(min-width:1000px){body{zoom:1.1}}
 
-.site-header nav a[aria-current="page"] {
+.press-heading a {
+  color: inherit;
+}
+
+.press-heading a span {
+  margin-inline-start: 0.25em;
   color: var(--blue);
-  text-decoration: underline;
-}
-
-.press-callout {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin: 0 0 32px;
-  padding: 16px 20px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: #edf5f9;
-  font-size: clamp(17px, 2vw, 21px);
-  font-weight: 600;
-  line-height: 1.4;
-}
-
-.press-callout:hover {
-  background: #e4f0f6;
+  font: 0.8em/1 system-ui, sans-serif;
 }
