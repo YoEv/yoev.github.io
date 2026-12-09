@@ -28,7 +28,7 @@
 <p class="roles">Researcher, engineer<br>and composer.</p>
 <p class="affiliation">Georgia Institute of Technology<br>CSE &amp; Music Technology</p>
 <a class="email" href="mailto:xiaosha@gatech.edu">xiaosha@gatech.edu</a>
-<div class="profile-links"><a href="../assets/documents/Xiaosha-Li-Academic-CV.pdf?v=24a039decad7">Academic CV ↗</a><a href="https://scholar.google.com/citations?user=cEA0NoIAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://github.com/YoEv">GitHub ↗</a><a href="https://evelyneehevler.wixsite.com/evelyneehevler">Artist website ↗</a></div>
+<div class="profile-links"><a href="../assets/documents/Xiaosha-Li-Academic-CV.pdf?v=5b79f8a1569a">Academic CV ↗</a><a href="https://scholar.google.com/citations?user=cEA0NoIAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://github.com/YoEv">GitHub ↗</a><a href="https://evelyneehevler.wixsite.com/evelyneehevler">Artist website ↗</a></div>
 <div class="sidebar-note">Listening across modalities.<br>Thinking through sound.</div>
 </aside>
 <main>
@@ -52,6 +52,13 @@
 <p>Across 22,160 audio and image benchmark questions, cumulative text evidence shows how much perception a question requires separately from how difficult it is to answer.</p>
 <div class="links"><a href="/papers/perceptual-information-audit.pdf">Manuscript PDF ↗</a></div>
 </article>
+<article class="paper" id="pitched-note-report">
+<div class="paper-meta">Research report · 2026</div>
+<h3><a href="../papers/pitched-note-representation.pdf">The Representation of a Pitched Note in Neural Music Generation</a></h3>
+<p class="authors"><strong>Xiaosha Li</strong>, Ziyu Wang, Alexander Lerch</p>
+<p>We trace pitch from codec tokens to the hidden states and generated notes of MusicGen and YuE, then test when a pitch change can preserve characteristics of the original instrument.</p>
+<div class="links"><a href="../papers/pitched-note-representation.pdf">Report PDF ↗</a></div>
+</article>
 </section>
 <section id="ongoing">
 <div class="section-heading"><h2>Ongoing work</h2></div>
@@ -61,9 +68,9 @@
 <div class="links"><a href="https://parallel-audio-context-evaluation.evevstudio.chatgpt.site/unified/report.html">Evaluation ↗</a></div>
 </article>
 <article class="work" id="representation-geometry">
-<h3>Representation Geometry and Post-Hoc Disentanglement in Audio Models</h3>
-<p>With Ziyu Wang and Alexander Lerch, I found that pitch can be read from audio representations and still resist independent editing. In MusicGen and YuE, steering a pitch direction shared across instruments and selecting continuations frame by frame let us change pitch while retaining harmonic characteristics of the original instrument in some trials.</p>
-<div class="links"><a href="../papers/pitched-note-representation.pdf">Paper ↗</a></div>
+<h3>Pitch Representation and Control in Neural Music Generation</h3>
+<p>With Ziyu Wang and Alexander Lerch, I found that <strong>pitch was easier to identify than to edit independently</strong>. A shared direction in the models’ hidden states distinguished tested pitches on new instruments. Steering along that direction and selecting continuations frame by frame improved pitch control. In MusicGen Small, 43.75% of TinySOL edits sustained the target pitch and matched the original instrument’s harmonic profile more closely than a comparison instrument’s.</p>
+<div class="links"><a href="../papers/pitched-note-representation.pdf">Research report ↗</a></div>
 </article>
 <article class="work" id="music-h-net">
 <h3>Music H-Net: Joint Modeling of Local Rhythm and Long-Range Musical Structure</h3>
